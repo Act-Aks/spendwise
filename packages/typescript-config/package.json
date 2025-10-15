@@ -1,0 +1,10 @@
+{
+  "name": "@spendwise/typescript-config",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "check": "pnpm ultracite check",
+    "fix": "pnpm ultracite fix"
+  }
+}

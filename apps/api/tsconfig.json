@@ -1,0 +1,3 @@
+{
+  "extends": "@spendwise/typescript-config/nestjs.json"
+}
